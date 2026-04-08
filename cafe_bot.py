@@ -4,10 +4,9 @@ import logging
 from aiogram.filters import Command
 from aiogram import types
 from aiogram import F
-from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.types import CallbackQuery
-from aiogram.types import BotCommand
+
 
 logging.basicConfig(level=logging.DEBUG)
 
